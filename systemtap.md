@@ -36,7 +36,7 @@ if ((p = calloc(number, size)) == NULL)
 Fault Injection:
 
 ```
-probe process("/home/guo/mongo/mongod").statement("*@os_alloc.c:39") {
+probe process("/home/$USER/mongo/mongod").statement("*@os_alloc.c:39") {
   $size = 0
 }
 ```
