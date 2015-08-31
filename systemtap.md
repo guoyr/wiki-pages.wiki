@@ -108,10 +108,10 @@ A note on performance: the probes should have low overhead. When I ran the follo
 global start_epoch
 global time_counter
 
-probe process("/home/guo/mongo/mongod").function("wt_snappy_compress") {
+probe process("/home/$USER/mongo/mongod").function("wt_snappy_compress") {
   start_epoch = gettimeofday_us()
 }
-probe process("/home/guo/mongo/mongod").function("wt_snappy_compress").return {
+probe process("/home/$USER/mongo/mongod").function("wt_snappy_compress").return {
   time_counter = gettimeofday_us() - start_epoch
 }
 probe timer.ms(1000) {
