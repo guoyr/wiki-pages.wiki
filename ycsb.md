@@ -1,0 +1,1 @@
+YCSB is a benchmark tool we use to measure MongoDB's performance. This article goes through how to set up YCSB to run your own performance tests, as well as some common strategies and pitfalls when running performance tests.
